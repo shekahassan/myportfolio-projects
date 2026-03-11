@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sheka Hassan Kargbo | DevOps Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        header p {
+            color: #38bdf8;
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about, .skills, .projects, .contact {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+            border-bottom: 2px solid #38bdf8;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-box {
+            background: #1e293b;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            background: #334155;
+            transform: translateY(-5px);
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            background: #334155;
+            transform: translateY(-5px);
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e293b;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sheka Hassan Kargbo</h1>
+    <p>DevOps Engineer</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+        I am Sheka Hassan Kargbo, a passionate DevOps Engineer focused on building scalable,
+        automated, and reliable infrastructure. I specialize in cloud computing,
+        CI/CD pipelines, containerization, and infrastructure as code.
+    </p>
+</section>
+
+<section id="skills" class="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-list">
+        <div class="skill-box">Linux</div>
+        <div class="skill-box">AWS</div>
+        <div class="skill-box">Docker</div>
+        <div class="skill-box">Kubernetes</div>
+        <div class="skill-box">Terraform</div>
+        <div class="skill-box">CI/CD</div>
+        <div class="skill-box">Git & GitHub</div>
+        <div class="skill-box">Monitoring & Logging</div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>CI/CD Pipeline Project</h3>
+        <p>
+            Designed and implemented a complete CI/CD pipeline using GitHub Actions
+            and Docker to automate testing and deployment.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>AWS Infrastructure with Terraform</h3>
+        <p>
+            Built scalable AWS infrastructure using Infrastructure as Code (Terraform),
+            including EC2, VPC, and security groups.
+        </p>
+    </div>
+
+    <div class="project-card">
+        <h3>Kubernetes Deployment</h3>
+        <p>
+            Containerized applications using Docker and deployed them
+            into Kubernetes clusters with rolling updates.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:shekahassankargbo1@gmail.com">shekahassankargbo1@gmail.com</a></p>
+</section>
+
+<footer>
+    © 2026 Sheka Hassan Kargbo | DevOps Engineer
+</footer>
+
+</body>
+</html>
